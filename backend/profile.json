@@ -1,0 +1,170 @@
+{
+  "chapter": 43,
+  "title": "MCP Developer Experience Toolkit",
+  "concept": "Capstone I — MCP Developer Toolkit: Design, Build and Validate an MCP Ecosystem",
+  "domain": "Developer Tools",
+  "policy": "This is a capstone PRD framing chapter deliverables are specifications, acceptance criteria and architecture—not code.",
+  "entities": [
+    "Project",
+    "service manifest",
+    "capability schema",
+    "test plan",
+    "evidence artifact"
+  ],
+  "capabilities": [
+    {
+      "name": "project_specification",
+      "description": "Project specification",
+      "server": "primary"
+    },
+    {
+      "name": "server_catalogue",
+      "description": "server catalogue",
+      "server": "primary"
+    },
+    {
+      "name": "schema_validation",
+      "description": "schema validation",
+      "server": "primary"
+    },
+    {
+      "name": "test_plan_management",
+      "description": "test-plan management",
+      "server": "primary"
+    },
+    {
+      "name": "docs_portal",
+      "description": "docs portal",
+      "server": "primary"
+    }
+  ],
+  "servers": [
+    "primary"
+  ],
+  "read_only": false,
+  "workflow": "developer_experience-review",
+  "records": [
+    {
+      "id": "14969470-8949-485e-ad7a-73e6eea3861b",
+      "workspace": "workspace-east",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Project / synthetic alpha",
+      "kind": "Project",
+      "data": {
+        "manifest": {
+          "name": "research-context-spec",
+          "owner": "developer-platform",
+          "capabilities": [
+            "context.read",
+            "review.propose"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aaffb4d0-eae9-4971-bccf-d743c1673fb2",
+      "workspace": "workspace-east",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Project / synthetic beta",
+      "kind": "Project",
+      "data": {
+        "manifest": {
+          "name": "research-context-spec",
+          "owner": "developer-platform",
+          "capabilities": [
+            "context.read",
+            "review.propose"
+          ]
+        }
+      }
+    },
+    {
+      "id": "02f867ac-dd2c-4c5a-9f18-d1ac9a0f9ad5",
+      "workspace": "workspace-west",
+      "subject": "subject-alpha",
+      "encounter": "encounter-alpha",
+      "title": "Project / synthetic alpha",
+      "kind": "Project",
+      "data": {
+        "manifest": {
+          "name": "research-context-spec",
+          "owner": "developer-platform",
+          "capabilities": [
+            "context.read",
+            "review.propose"
+          ]
+        }
+      }
+    },
+    {
+      "id": "7dc1899c-7f3d-443d-9377-92f38af689f4",
+      "workspace": "workspace-west",
+      "subject": "subject-beta",
+      "encounter": "encounter-beta",
+      "title": "Project / synthetic beta",
+      "kind": "Project",
+      "data": {
+        "manifest": {
+          "name": "research-context-spec",
+          "owner": "developer-platform",
+          "capabilities": [
+            "context.read",
+            "review.propose"
+          ]
+        }
+      }
+    }
+  ],
+  "example_parameters": {},
+  "denied_parameters": null,
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "record_schema": {
+    "type": "object",
+    "properties": {
+      "manifest": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "owner",
+          "capabilities"
+        ]
+      }
+    },
+    "required": [
+      "manifest"
+    ]
+  },
+  "ui_port": 5216,
+  "api_port": 8043,
+  "accent": "#745381",
+  "personas": [
+    "MCP developer",
+    "platform engineer",
+    "reviewer"
+  ],
+  "limitations": [
+    "Synthetic fixtures only; no external-system operation, professional decision or compliance certification.",
+    "Public local demo identities are not production authentication.",
+    "Specification/review companion only; the capstone PRD-only boundary is preserved."
+  ]
+}

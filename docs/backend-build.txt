@@ -1,0 +1,59 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 905B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 600B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/mcp-ch12-companion-backend:local
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 83B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 65.68kB 0.1s done
+#5 DONE 0.1s
+
+#6 [1/8] FROM docker.io/library/mcp-ch12-companion-backend:local@sha256:3c8719b95ea054f0293653d516a585ecec422d6292ee8b184def890f458afabc
+#6 resolve docker.io/library/mcp-ch12-companion-backend:local@sha256:3c8719b95ea054f0293653d516a585ecec422d6292ee8b184def890f458afabc 0.0s done
+#6 DONE 0.1s
+
+#7 [3/8] COPY requirements.lock ./
+#7 CACHED
+
+#8 [4/8] RUN pip install -r requirements.lock && (id -u companion >/dev/null 2>&1 || useradd --uid 10001 --create-home companion)
+#8 CACHED
+
+#9 [2/8] WORKDIR /app
+#9 CACHED
+
+#10 [5/8] COPY companion ./companion
+#10 CACHED
+
+#11 [6/8] COPY tests ./tests
+#11 CACHED
+
+#12 [7/8] COPY . /project/backend
+#12 DONE 0.1s
+
+#13 [8/8] COPY profile.json /project/profile.json
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.2s done
+#14 exporting manifest sha256:427389d104592be09ff3dcfd3d5ae52a3fb0a2041b8a46327ada22e9847be5ed 0.0s done
+#14 exporting config sha256:0fed6ea908d30e0b567e589bc0ceed7ddf8e6e908c7fc3b8839017d4d02cb9d3 0.0s done
+#14 exporting attestation manifest sha256:4ef4d13c90d42abcd71b739dc3f3fd055fe5d4015ea04ef820871ad6fd87d49d 0.1s done
+#14 exporting manifest list sha256:19e76565ca41b3647e0d57402850d8f57ff1ce656539e88227974586b8012b68
+#14 exporting manifest list sha256:19e76565ca41b3647e0d57402850d8f57ff1ce656539e88227974586b8012b68 0.0s done
+#14 naming to docker.io/library/mcp-ch43-companion-backend:local done
+#14 unpacking to docker.io/library/mcp-ch43-companion-backend:local
+#14 unpacking to docker.io/library/mcp-ch43-companion-backend:local 0.5s done
+#14 DONE 1.4s
+
+#15 resolving provenance for metadata file
+#15 DONE 0.1s

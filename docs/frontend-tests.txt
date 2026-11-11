@@ -1,0 +1,15 @@
+
+> mcp-ch43-mcp-developer-experience-toolkit@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.0 /tmp/chapter-frontend-isSdX8
+
+ ✓ src/WorkflowLifecycle.test.tsx (2 tests) 109ms
+ ✓ src/learning.test.tsx (10 tests) 255ms
+
+ Test Files  2 passed (2)
+      Tests  12 passed (12)
+   Start at  17:42:23
+   Duration  1.06s (environment 43%, tests 22%, transform 16%, setup 12%, import 7%, worker 1%)
+

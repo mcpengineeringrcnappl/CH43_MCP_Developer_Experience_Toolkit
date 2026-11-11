@@ -1,0 +1,17 @@
+{
+  "chapter": 43,
+  "directory": "CH43_MCP_Developer_Experience_Toolkit",
+  "title": "MCP Developer Experience Toolkit",
+  "status": "verified-sandbox-companion",
+  "verification_scope": "reliability-v2",
+  "verification_base": "python:3.13-slim",
+  "backend_tests": 30,
+  "frontend_tests": 12,
+  "database_role": "application DML allowed; schema DDL denied",
+  "packaged_without_bind_mounts": "passed",
+  "browser_checks": 19,
+  "screenshots": 18,
+  "verified_at": "2026-11-10T17:43:48.234Z",
+  "duration_seconds": 91,
+  "limits": "Bounded synthetic companion; external integrations and production qualification are not claimed."
+}
